@@ -1,7 +1,8 @@
 ---
 title: "Weekly Tech Digest - November 01, 2026"
 date: 2026-11-01
-description: "A curated weekly roundup of the most interesting stories in tech"
+description: "This week in tech: HackerTube: YouTube built from videos recommended by HN, Ghostty 1.4, MacBook Pro with PROLED XDR Display and Touch, and more."
+hiddenInHomeList: true
 tags:
   - "ai"
   - "big-tech"

@@ -1,7 +1,8 @@
 ---
 title: "Weekly Tech Digest - August 02, 2026"
 date: 2026-08-02
-description: "A curated weekly roundup of the most interesting stories in tech"
+description: "This week in tech: Show HN: Elevators, Stacked PRs are now live on GitHub, Read this before you buy that TV streaming stick, and more."
+hiddenInHomeList: true
 tags:
   - "ai"
   - "corporate-culture"

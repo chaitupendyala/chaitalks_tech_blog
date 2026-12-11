@@ -1,7 +1,8 @@
 ---
 title: "Weekly Tech Digest - May 10, 2026"
 date: 2026-05-10
-description: "A curated weekly roundup of the most interesting stories in tech"
+description: "This week in tech: Google Chrome silently installs a 4 GB AI model on your device without consent, and more."
+hiddenInHomeList: true
 tags:
   - "ai"
   - "open-source"

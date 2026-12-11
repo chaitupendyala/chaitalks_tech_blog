@@ -1,7 +1,8 @@
 ---
 title: "Weekly Tech Digest - April 05, 2026"
 date: 2026-04-05
-description: "A curated weekly roundup of the most interesting stories in tech"
+description: "This week in tech: LinkedIn is searching your browser extensions, Oracle slashes 30k jobs, Steam on Linux Use Skyrocketed Above 5% in March, and more."
+hiddenInHomeList: true
 tags:
   - "ai"
   - "education"

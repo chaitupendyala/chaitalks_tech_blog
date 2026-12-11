@@ -1,7 +1,8 @@
 ---
 title: "Weekly Tech Digest - June 07, 2026"
 date: 2026-06-07
-description: "A curated weekly roundup of the most interesting stories in tech"
+description: "This week in tech: Elixir v1.20: Now a gradually typed language, Cloudflare Turnstile requiring fingerprintable WebGL, and more."
+hiddenInHomeList: true
 tags:
   - "ai"
   - "development"

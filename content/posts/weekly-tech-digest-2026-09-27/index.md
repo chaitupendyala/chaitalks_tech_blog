@@ -1,7 +1,8 @@
 ---
 title: "Weekly Tech Digest - September 27, 2026"
 date: 2026-09-27
-description: "A curated weekly roundup of the most interesting stories in tech"
+description: "This week in tech: F-Droid 2.0, MiMo v2.6, Linux support is coming to Snapdragon X2 series, and more."
+hiddenInHomeList: true
 tags:
   - "advertising"
   - "ai"

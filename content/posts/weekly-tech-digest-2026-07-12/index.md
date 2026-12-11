@@ -1,7 +1,8 @@
 ---
 title: "Weekly Tech Digest - July 12, 2026"
 date: 2026-07-12
-description: "A curated weekly roundup of the most interesting stories in tech"
+description: "This week in tech: GPT-5.6, TypeScript 7, Postgres rewritten in Rust, now passing 100% of the Postgres regression tests, and more."
+hiddenInHomeList: true
 tags:
   - "ai"
   - "legal-battles"

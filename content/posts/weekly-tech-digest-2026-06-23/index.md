@@ -1,7 +1,8 @@
 ---
 title: "Weekly Tech Digest - June 23, 2026"
 date: 2026-06-23
-description: "A curated weekly roundup of the most interesting stories in tech"
+description: "This week in tech: Steam Machine launches today, Deno Desktop, GrapheneOS has been ported to Android 17, and more."
+hiddenInHomeList: true
 tags:
   - "ai"
   - "education"

@@ -1,7 +1,8 @@
 ---
 title: "Weekly Tech Digest - April 12, 2026"
 date: 2026-04-12
-description: "A curated weekly roundup of the most interesting stories in tech"
+description: "This week in tech: LittleSnitch for Linux, Microsoft terminated the account VeraCrypt used to sign Windows drivers, and more."
+hiddenInHomeList: true
 tags:
   - "ai"
   - "linux"

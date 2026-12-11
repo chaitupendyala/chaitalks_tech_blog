@@ -1,7 +1,8 @@
 ---
 title: "Weekly Tech Digest - September 06, 2026"
 date: 2026-09-06
-description: "A curated weekly roundup of the most interesting stories in tech"
+description: "This week in tech: Audacity 4.0, Hang on to Your Firefox, Google Has Removed MV2 Extensions from the Chrome Web Store, Including UBO, and more."
+hiddenInHomeList: true
 tags:
   - "ai"
   - "language-models"

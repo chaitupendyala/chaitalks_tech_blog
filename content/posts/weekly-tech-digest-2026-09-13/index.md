@@ -1,7 +1,8 @@
 ---
 title: "Weekly Tech Digest - September 13, 2026"
 date: 2026-09-13
-description: "A curated weekly roundup of the most interesting stories in tech"
+description: "This week in tech: iPhone Duo, Shopify is moving from React Native back to Swift and Kotlin, Rust is tier-1 language at Microsoft, and more."
+hiddenInHomeList: true
 tags:
   - "ai"
   - "development"

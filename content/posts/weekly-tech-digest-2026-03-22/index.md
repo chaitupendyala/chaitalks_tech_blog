@@ -13,6 +13,7 @@ categories:
   - "tech-news"
 comments: true
 description: "This week in tech: Google's 24-hour sideloading delay on Android, open-source updates, and AI news worth a read."
+hiddenInHomeList: true
 ---
 
 Hey there, tech enthusiasts! This week's roundup brings a mix of innovation, controversy, and a bit of nostalgia. Dive in for the latest updates on open-source projects, AI developments, and some intriguing opinions from notable tech figures.

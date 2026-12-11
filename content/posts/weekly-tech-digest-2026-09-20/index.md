@@ -1,7 +1,8 @@
 ---
 title: "Weekly Tech Digest - September 20, 2026"
 date: 2026-09-20
-description: "A curated weekly roundup of the most interesting stories in tech"
+description: "This week in tech: Nvidia announces native GPU programming in Rust, Fujitsu launches made-in-Japan next-generation CPU FUJITSU-MONAKA, and more."
+hiddenInHomeList: true
 tags:
   - "ai"
   - "gpu"

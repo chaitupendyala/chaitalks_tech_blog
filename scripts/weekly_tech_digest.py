@@ -15,6 +15,8 @@ from urllib.parse import quote_plus
 import requests
 import openai
 
+from digest_description import build_description
+
 # Paths
 REPO_ROOT = pathlib.Path(__file__).resolve().parent.parent
 CONTENT_DIR = REPO_ROOT / "content" / "posts"
@@ -140,12 +142,21 @@ def render_markdown(digest_data, digest_date):
     extra_tags = digest_data.get("tags", [])
     all_tags = sorted(set(base_tags + extra_tags))
 
+    # Description names this week's top stories so each digest is unique in search
+    story_titles = [
+        story.get("title", "")
+        for category in digest_data.get("categories", [])
+        for story in category.get("stories", [])
+    ]
+    description = json.dumps(build_description(story_titles), ensure_ascii=False)
+
     # Frontmatter
     tags_yaml = "\n".join(f'  - "{t}"' for t in all_tags)
     frontmatter = f"""---
 title: "{title}"
 date: {date_str}
-description: "A curated weekly roundup of the most interesting stories in tech"
+description: {description}
+hiddenInHomeList: true
 tags:
 {tags_yaml}
 categories:

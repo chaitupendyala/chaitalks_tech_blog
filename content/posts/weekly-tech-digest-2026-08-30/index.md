@@ -1,7 +1,8 @@
 ---
 title: "Weekly Tech Digest - August 30, 2026"
 date: 2026-08-30
-description: "A curated weekly roundup of the most interesting stories in tech"
+description: "This week in tech: Apple introduces M6 and M5 Ultra, Xiaomi: New CPU matches Apple cores single threaded, much faster multithreaded, and more."
+hiddenInHomeList: true
 tags:
   - "ai"
   - "hardware"

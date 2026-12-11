@@ -1,7 +1,8 @@
 ---
 title: "Weekly Tech Digest - June 28, 2026"
 date: 2026-06-28
-description: "A curated weekly roundup of the most interesting stories in tech"
+description: "This week in tech: Steam Machine launches today, Deno Desktop, Apple raises prices of MacBooks, iPads, and more."
+hiddenInHomeList: true
 tags:
   - "ai"
   - "development"

@@ -1,7 +1,8 @@
 ---
 title: "Weekly Tech Digest - November 29, 2026"
 date: 2026-11-29
-description: "A curated weekly roundup of the most interesting stories in tech"
+description: "This week in tech: Nvidia Reinstates Jensen Huang as CEO, Audible removes download option for purchased audiobooks, and more."
+hiddenInHomeList: true
 tags:
   - "ai"
   - "ceo"
