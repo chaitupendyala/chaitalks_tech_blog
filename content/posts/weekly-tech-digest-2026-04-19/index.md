@@ -1,7 +1,8 @@
 ---
 title: "Weekly Tech Digest - April 19, 2026"
 date: 2026-04-19
-description: "A curated weekly roundup of the most interesting stories in tech"
+description: "This week in tech: DaVinci Resolve – Photo, GitHub Stacked PRs, Cloudflare Email Service, and more."
+hiddenInHomeList: true
 tags:
   - "ai"
   - "development"

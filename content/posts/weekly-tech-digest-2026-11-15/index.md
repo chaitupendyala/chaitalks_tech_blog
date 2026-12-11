@@ -1,7 +1,8 @@
 ---
 title: "Weekly Tech Digest - November 15, 2026"
 date: 2026-11-15
-description: "A curated weekly roundup of the most interesting stories in tech"
+description: "This week in tech: SpaceX catches the Starship to end Flight 15, Service degradation on Microsoft 365, AWS emulator, and more."
+hiddenInHomeList: true
 tags:
   - "ai"
   - "archaeology"

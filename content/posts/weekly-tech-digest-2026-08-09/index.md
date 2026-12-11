@@ -1,7 +1,8 @@
 ---
 title: "Weekly Tech Digest - August 09, 2026"
 date: 2026-08-09
-description: "A curated weekly roundup of the most interesting stories in tech"
+description: "This week in tech: AMD acquires Taalas to boost inference performance by etching models in silicon, and more."
+hiddenInHomeList: true
 tags:
   - "ai"
   - "developer-tools"

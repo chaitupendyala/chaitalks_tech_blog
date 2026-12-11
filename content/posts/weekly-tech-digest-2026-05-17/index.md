@@ -1,7 +1,8 @@
 ---
 title: "Weekly Tech Digest - May 17, 2026"
 date: 2026-05-17
-description: "A curated weekly roundup of the most interesting stories in tech"
+description: "This week in tech: Linux gaming is faster because Windows APIs are becoming Linux kernel features, RTX 5090 and M4 MacBook Air: Can It Game?, and more."
+hiddenInHomeList: true
 tags:
   - "ai"
   - "development"

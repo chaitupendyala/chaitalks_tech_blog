@@ -1,7 +1,8 @@
 ---
 title: "Weekly Tech Digest - October 25, 2026"
 date: 2026-10-25
-description: "A curated weekly roundup of the most interesting stories in tech"
+description: "This week in tech: DeepInfer: High-performance inference framework for DeepSeek models, Kimi K3.1 Pro and K3.1 Pro Highspeed, Linux 7.3, and more."
+hiddenInHomeList: true
 tags:
   - "ai"
   - "gaming"

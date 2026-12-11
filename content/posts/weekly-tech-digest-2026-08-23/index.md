@@ -1,7 +1,8 @@
 ---
 title: "Weekly Tech Digest - August 23, 2026"
 date: 2026-08-23
-description: "A curated weekly roundup of the most interesting stories in tech"
+description: "This week in tech: Kagi added a setting for removing paywalled links from search results, Firefox for iOS now has a native adblocker, Go 1.27, and more."
+hiddenInHomeList: true
 tags:
   - "adblocker"
   - "ai"

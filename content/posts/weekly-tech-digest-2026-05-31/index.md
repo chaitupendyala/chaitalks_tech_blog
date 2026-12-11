@@ -1,7 +1,8 @@
 ---
 title: "Weekly Tech Digest - May 31, 2026"
 date: 2026-05-31
-description: "A curated weekly roundup of the most interesting stories in tech"
+description: "This week in tech: Claude Opus 4.8, YouTube to automatically label AI-generated videos, Microsoft Office 2019 and 2021 for Mac view-only conversion, and more."
+hiddenInHomeList: true
 tags:
   - "ai"
   - "developer-tools"

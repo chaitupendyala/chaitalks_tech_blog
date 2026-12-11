@@ -1,7 +1,8 @@
 ---
 title: "Weekly Tech Digest - June 14, 2026"
 date: 2026-06-14
-description: "A curated weekly roundup of the most interesting stories in tech"
+description: "This week in tech: Show HN: Homebrew 6.0.0, macOS Container Machines, Electric motors with no rare earths, and more."
+hiddenInHomeList: true
 tags:
   - "ai"
   - "electric-vehicles"

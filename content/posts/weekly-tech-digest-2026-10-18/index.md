@@ -1,7 +1,8 @@
 ---
 title: "Weekly Tech Digest - October 18, 2026"
 date: 2026-10-18
-description: "A curated weekly roundup of the most interesting stories in tech"
+description: "This week in tech: Tesla Roadster, Firefox Enterprise, Apple HomeView, and more."
+hiddenInHomeList: true
 tags:
   - "ai"
   - "development"

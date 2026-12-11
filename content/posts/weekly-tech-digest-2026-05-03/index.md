@@ -1,7 +1,8 @@
 ---
 title: "Weekly Tech Digest - May 03, 2026"
 date: 2026-05-03
-description: "A curated weekly roundup of the most interesting stories in tech"
+description: "This week in tech: Zed 1.0, TI-84 Evo, Ghostty is leaving GitHub, and more."
+hiddenInHomeList: true
 tags:
   - "ai"
   - "decentralization"

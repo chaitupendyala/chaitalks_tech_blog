@@ -1,7 +1,8 @@
 ---
 title: "Weekly Tech Digest - July 26, 2026"
 date: 2026-07-26
-description: "A curated weekly roundup of the most interesting stories in tech"
+description: "This week in tech: Show HN: Bento - An entire PowerPoint in one HTML file (edit+view+data+collab), Android may soon restrict on-device ADB, and more."
+hiddenInHomeList: true
 tags:
   - "ai"
   - "android"

@@ -1,7 +1,8 @@
 ---
 title: "Weekly Tech Digest - October 04, 2026"
 date: 2026-10-04
-description: "A curated weekly roundup of the most interesting stories in tech"
+description: "This week in tech: Gemini 4 Argon, Pi 1.0, Clef: Open-weight decision models, and new RL fine-tuning platform, and more."
+hiddenInHomeList: true
 tags:
   - "ai"
   - "developer-tools"

@@ -1,7 +1,8 @@
 ---
 title: "Weekly Tech Digest - July 05, 2026"
 date: 2026-07-05
-description: "A curated weekly roundup of the most interesting stories in tech"
+description: "This week in tech: Qwen 3.6 27B is the sweet spot for local development, Podman v6.0.0, and more."
+hiddenInHomeList: true
 tags:
   - "ai"
   - "digital-rights"

@@ -1,7 +1,8 @@
 ---
 title: "Weekly Tech Digest - August 16, 2026"
 date: 2026-08-16
-description: "A curated weekly roundup of the most interesting stories in tech"
+description: "This week in tech: Firefox is now the last major browser that still supports uBlock Origin, and more."
+hiddenInHomeList: true
 tags:
   - "ai"
   - "ethics"

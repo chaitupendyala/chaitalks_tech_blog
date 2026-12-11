@@ -1,7 +1,8 @@
 ---
 title: "Weekly Tech Digest - April 26, 2026"
 date: 2026-04-26
-description: "A curated weekly roundup of the most interesting stories in tech"
+description: "This week in tech: Framework Laptop 13 Pro, All phones sold in the EU to have replaceable batteries from 2027, Windows 9x Subsystem for Linux, and more."
+hiddenInHomeList: true
 tags:
   - "ai"
   - "apple"

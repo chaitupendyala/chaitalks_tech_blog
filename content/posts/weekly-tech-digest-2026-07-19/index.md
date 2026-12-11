@@ -1,7 +1,8 @@
 ---
 title: "Weekly Tech Digest - July 19, 2026"
 date: 2026-07-19
-description: "A curated weekly roundup of the most interesting stories in tech"
+description: "This week in tech: LG monitors silently install software through Windows Update without consent, and more."
+hiddenInHomeList: true
 tags:
   - "ai"
   - "digital-ownership"

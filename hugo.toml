@@ -4,12 +4,12 @@ title = 'ChaiTalks.Tech'
 theme = 'PaperMod'
 
 [outputs]
-home = ["HTML", "RSS", "JSON", "Sitemap"]
+home = ["HTML", "RSS", "JSON"]
 
 [params]
 env = 'production'
-author = 'Chai'
-description = 'ChaiTalks.Tech — Chai writes about AI, software, and interesting things he is building.'
+author = 'Phani Chaitanya Pendyala'
+description = 'ChaiTalks.Tech is the blog of Phani Chaitanya Pendyala (Chai), a software engineer writing about AI, software, and the things he builds.'
 keywords = ['AI', 'software', 'technology', 'MCP', 'LLM', 'developer', 'blog']
 ShowReadingTime = true
 ShowShareButtons = true
@@ -21,6 +21,15 @@ comments = true
 
 [params.schema]
 publisherType = 'Person'
+personAlternateName = 'Chai'
+personJobTitle = 'Software Engineer'
+personImage = 'https://github.com/chaitupendyala.png'
+siteAlternateNames = ['ChaiTalks', 'Chai Talks Tech']
+sameAs = [
+  'https://github.com/chaitupendyala',
+  'https://www.linkedin.com/in/phani-chaitanya-pendyala-88327bba',
+  'https://x.com/ChaiTalksTech',
+]
 
 [params.label]
   icon = "logo.png"
@@ -29,7 +38,7 @@ publisherType = 'Person'
 [params.homeInfoParams]
   Title = "Hi, I'm Chai 👋"
   Content = """
-ChaiTalks.Tech is a place where I talk about interesting things I come across or am currently building.
+I'm Phani Chaitanya Pendyala, a software engineer, and ChaiTalks.Tech is a place where I talk about interesting things I come across or am currently building.
 I hope you find these as interesting as I do.
 
 Find me online:
@@ -62,17 +71,22 @@ Find me online:
   weight = 2
 
 [[menus.main]]
+  name = "Digest"
+  url = "/digest/"
+  weight = 3
+
+[[menus.main]]
   name = "Archive"
   url = "/archives/"
-  weight = 3
+  weight = 4
 
 [[menus.main]]
   name = "Tags"
   url = "/tags/"
-  weight = 4
+  weight = 5
 
 [[menus.main]]
   name = "Search"
   url = "/search/"
-  weight = 5
+  weight = 6
 

@@ -1,7 +1,8 @@
 ---
 title: "Weekly Tech Digest - October 11, 2026"
 date: 2026-10-11
-description: "A curated weekly roundup of the most interesting stories in tech"
+description: "This week in tech: Cloudflare acquires Deno, Triple-A Minesweeper, Whistle: Speech to Text in 16.9 MB, and more."
+hiddenInHomeList: true
 tags:
   - "ai"
   - "industry-impact"

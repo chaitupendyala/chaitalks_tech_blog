@@ -1,7 +1,8 @@
 ---
 title: "Weekly Tech Digest - December 06, 2026"
 date: 2026-12-06
-description: "A curated weekly roundup of the most interesting stories in tech"
+description: "This week in tech: NSA advises immediate transition to post-quantum cryptography, Cloudflare will be fully post-quantum in 2027, and more."
+hiddenInHomeList: true
 tags:
   - "ai"
   - "investing"

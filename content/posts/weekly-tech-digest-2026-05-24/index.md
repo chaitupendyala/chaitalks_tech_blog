@@ -1,7 +1,8 @@
 ---
 title: "Weekly Tech Digest - May 24, 2026"
 date: 2026-05-24
-description: "A curated weekly roundup of the most interesting stories in tech"
+description: "This week in tech: Shipping a laptop to a refugee camp in Uganda, GitHub confirms breach of 3,800 repos via malicious VSCode extension, and more."
+hiddenInHomeList: true
 tags:
   - "accessibility"
   - "ai"

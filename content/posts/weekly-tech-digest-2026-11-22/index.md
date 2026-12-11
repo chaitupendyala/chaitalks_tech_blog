@@ -1,7 +1,8 @@
 ---
 title: "Weekly Tech Digest - November 22, 2026"
 date: 2026-11-22
-description: "A curated weekly roundup of the most interesting stories in tech"
+description: "This week in tech: Unauthenticated remote code execution in Nginx, Java4Shell: RCE in OpenJDK when processing Base64, Gemini 4 Neon, and more."
+hiddenInHomeList: true
 tags:
   - "ai"
   - "cpu-architecture"

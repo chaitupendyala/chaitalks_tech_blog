@@ -1,7 +1,8 @@
 ---
 title: "Weekly Tech Digest - November 08, 2026"
 date: 2026-11-08
-description: "A curated weekly roundup of the most interesting stories in tech"
+description: "This week in tech: sshole, Libghostty 1.0, Discord is ditching Electron and its new app uses less RAM, and more."
+hiddenInHomeList: true
 tags:
   - "ai"
   - "development"
