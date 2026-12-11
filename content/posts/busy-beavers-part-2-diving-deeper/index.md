@@ -1,11 +1,11 @@
 ---
-title: "Busy Beavers: Part 2: Diving Deeper"
+title: "The Busy Beaver Function Explained: Busy Beavers, Part 2"
 date: 2025-05-05
 categories: 
   - "computer-science"
   - "mathematics"
 series: "Busy Beavers Series"
-description: "How a simple question about Turing machines leads to the Busy Beaver function — a number sequence that grows faster than anything computable."
+description: "What the Busy Beaver function is, how S(n) and Σ(n) are defined, and why it grows faster than any computable function. Part 2 of 3."
 tags:
   - "computer-science"
   - "theory-of-computation"
@@ -16,7 +16,7 @@ Welcome to part two of my three-part series on the **Busy Beaver problem**.
 
 * * *
 
-### A Quick Recap
+## A Quick Recap
 
 If you haven't read [Part 1](https://chaitalks.tech/posts/busy-beavers-part-1-what-is-a-turing-machine/) yet, here's the short version.
 
@@ -26,7 +26,7 @@ The **Busy Beaver problem** asks: for a given number of states, what's the maxim
 
 * * *
 
-### The Formal Setup
+## The Formal Setup
 
 Let's be a bit more precise. For a positive integer n, define:
 
@@ -39,7 +39,7 @@ That tension, well-defined but unknowable, is at the heart of why this problem i
 
 * * *
 
-### Why Is It Hard?
+## Why Is It Hard?
 
 At first glance the approach looks straightforward enough. For a given n:
 
@@ -50,17 +50,17 @@ At first glance the approach looks straightforward enough. For a given n:
 
 Let's see how that holds up for small n.
 
-#### 1 State
+### 1 State
 
 A 1-state machine doesn't have much room to work with. After accounting for all combinations, the best it can do is write a single 1 and halt. So S(1) = 1 and Σ(1) = 1. Easy.
 
-#### 2 States
+### 2 States
 
 With 2 states, the number of possible machines jumps significantly. Each state needs a rule for reading a 0 and a rule for reading a 1. Each rule specifies what to write, which direction to move, and which state to go to next. Work it out and you get 20,736 possible 2-state machines. That's still feasible to brute-force, and researchers have done exactly that.
 
 The winner runs for **6 steps** and writes **4 ones** before halting. So S(2) = 6 and Σ(2) = 4. Still manageable.
 
-#### Then It Blows Up
+### Then It Blows Up
 
 For 3 states, you're looking at around 10 million possible machines. For 4 states, billions. For 5 states, trillions. And most of them don't halt.
 
@@ -68,10 +68,10 @@ So the challenge isn't just running the simulations. It's figuring out which mac
 
 * * *
 
-### What Comes Next
+## What Comes Next
 
 So what do you do with a problem that can't be solved in general? You solve it anyway, for small cases, by rolling up your sleeves and combining brute force with mathematical ingenuity.
 
 The values of S(n) and Σ(n) have only been confirmed for small n. S(5) is known now, but it took years of collaborative work across researchers, formal proofs, and raw computation to nail it down. And even that pales compared to what happens at n = 6.
 
-In Part 3, we'll look at what's been confirmed, what's still unresolved, and just how quickly this problem escapes everything we know how to do.
+In [Part 3](/posts/busy-beavers-part-3-how-far-weve-come-and-how-far-we-cant-go-yet/), we'll look at what's been confirmed, what's still unresolved, and just how quickly this problem escapes everything we know how to do.

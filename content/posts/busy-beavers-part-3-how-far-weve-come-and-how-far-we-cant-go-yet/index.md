@@ -1,11 +1,11 @@
 ---
-title: "Busy Beavers: Part 3: How Far We've Come – and How Far We Can't Go (Yet)"
+title: "Busy Beaver Numbers, BB(5) and Beyond: Busy Beavers, Part 3"
 date: 2025-05-12
 categories: 
   - "computer-science"
   - "mathematics"
 series: "Busy Beavers Series"
-description: "Where the Busy Beaver hunt stands today: the values we know, the BB(5) breakthrough, and why BB(6) may be forever out of reach."
+description: "The known Busy Beaver numbers from n = 1 to 5, how the BB(5) value was finally proven, and why BB(6) may be forever out of reach. Part 3 of 3."
 tags:
   - "computer-science"
   - "theory-of-computation"
@@ -18,7 +18,7 @@ Now let's look at where things actually stand.
 
 * * *
 
-## What We Actually Know
+## The Busy Beaver Numbers We Know
 
 The challenge with the Busy Beaver problem is that for small n, it's hard. For large n, it's provably impossible. But "small" here is relative. Researchers have put enormous effort into confirming values for the first five cases.
 

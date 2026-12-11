@@ -1,7 +1,7 @@
 ---
-title: "How Transformer Architecture Works: A Friendly, Visual Guide"
+title: "Transformer Architecture Explained: A Visual Guide"
 date: 2026-05-13
-description: "A friendly, visual guide to how the Transformer works: self-attention, multi-head attention, positional encoding, and why it replaced RNNs."
+description: "Transformer architecture explained with diagrams: embeddings, positional encoding, self-attention, multi-head attention and the decoder, step by step."
 categories:
   - "ai"
   - "machine-learning"

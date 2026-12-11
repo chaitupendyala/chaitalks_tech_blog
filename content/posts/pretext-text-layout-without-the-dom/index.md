@@ -1,5 +1,5 @@
 ---
-title: "Pretext: Measuring Text Without Touching the DOM"
+title: "Pretext: A JavaScript Library for Measuring Text Without the DOM"
 date: 2026-04-03
 draft: false
 categories:
@@ -14,7 +14,7 @@ tags:
   - "typescript"
   - "virtual-scroll"
   - "web-performance"
-description: "Pretext is a small library that measures paragraph heights and handles text layout without triggering DOM reflow. Here is how it works and why it matters."
+description: "Pretext is a small TypeScript library by Cheng Lou that measures text and lays out paragraphs without DOM reflow. Here's how it works and when to use it."
 ---
 
 Here is a problem you have probably run into. You need to know how tall a block of text is before it renders. Maybe you are building a virtual scroll list and need to allocate space for off-screen items. Maybe you are laying out a chat UI and want the window to land at the right scroll position before messages appear. So you do the thing everyone does: insert the element into the DOM with `visibility: hidden`, read `offsetHeight`, then pull it back out.
