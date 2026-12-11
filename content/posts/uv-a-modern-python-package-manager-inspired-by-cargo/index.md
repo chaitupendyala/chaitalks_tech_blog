@@ -1,10 +1,10 @@
 ---
-title: "UV: A Modern Python Package Manager Inspired by Cargo"
+title: "uv vs pip: The Cargo-Inspired Python Package Manager"
 date: 2025-05-19
 categories: 
   - "programming-languages"
   - "python"
-description: "How uv replaces pip, virtualenv, and pipx with one fast Rust-powered tool — and what Python packaging borrows from Cargo."
+description: "uv is a fast, Rust-built Python package manager inspired by Cargo. How it compares with pip, how to install it (including cargo install), and its limits."
 tags:
   - "python"
   - "developer-tools"
@@ -16,7 +16,7 @@ Python packaging has always been a bit of a mess. You've got `pip` for installin
 
 * * *
 
-## What UV Actually Does
+## What uv Does, and How It Compares with pip
 
 UV is designed to be a **drop-in replacement for pip**, but it goes further than that. It handles package installation, dependency resolution, virtual environment management, and script running, all in a single binary.
 
@@ -40,7 +40,7 @@ Beyond speed:
 
 ## Using UV in Practice
 
-#### Installing UV
+### Installing uv (Including with cargo install)
 
 ```
 cargo install --git https://github.com/astral-sh/uv uv
@@ -48,7 +48,7 @@ cargo install --git https://github.com/astral-sh/uv uv
 
 Or check the [official installation docs](https://docs.astral.sh/uv/getting-started/installation/) for your platform.
 
-#### Starting a New Project
+### Starting a New Project
 
 ```
 $ uv init hello-world
@@ -67,7 +67,7 @@ UV creates:
 
 See the [project guide](https://docs.astral.sh/uv/guides/projects/) for more on what these files do.
 
-#### Adding Packages
+### Adding Packages
 
 ```
 $ uv add requests
@@ -79,7 +79,7 @@ $ uv add git+https://github.com/psf/requests
 
 More on [managing dependencies](https://docs.astral.sh/uv/guides/projects/#managing-dependencies).
 
-#### Virtual Environments
+### Virtual Environments
 
 ```
 # Create default .venv

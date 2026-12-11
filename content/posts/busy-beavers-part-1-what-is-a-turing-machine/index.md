@@ -1,12 +1,12 @@
 ---
-title: "Busy Beavers: Part 1 — What is a Turing Machine?"
+title: "What Is a Turing Machine? Busy Beavers, Part 1"
 date: 2025-04-28
 categories: 
   - "computer-science"
   - "mathematics"
 coverImage: "image.png"
 series: "Busy Beavers Series"
-description: "An intuitive introduction to Turing machines — the simplest possible computer — and the foundation you need to understand the Busy Beaver problem."
+description: "A beginner-friendly introduction to Turing machines: the tape, the head, states and halting, and how they set up the Busy Beaver problem. Part 1 of 3."
 tags:
   - "computer-science"
   - "theory-of-computation"
@@ -134,6 +134,6 @@ Simple machines. Infinite complexity.
 
 ## What's Coming Next
 
-In **Part 2**, I'll get into the Busy Beaver Problem properly: how it's formally defined, why tiny machines can produce outputs so large they're hard to comprehend, and some legendary Busy Beaver examples that honestly still kind of break my brain.
+In [Part 2](/posts/busy-beavers-part-2-diving-deeper/), I'll get into the Busy Beaver Problem properly: how it's formally defined, why tiny machines can produce outputs so large they're hard to comprehend, and some legendary Busy Beaver examples that honestly still kind of break my brain.
 
 It only gets wilder from here.

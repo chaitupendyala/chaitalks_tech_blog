@@ -1,9 +1,9 @@
 ---
-title: "Building an MCP Server with Python and FastMCP"
+title: "How to Build an MCP Server in Python with FastMCP"
 date: 2025-06-16
 categories: 
   - "ai"
-description: "A hands-on tutorial for building your first MCP server in Python with FastMCP and uv — from install to a working tool an AI model can call."
+description: "A step-by-step tutorial for building a Python MCP (Model Context Protocol) server with FastMCP and uv, from install to a tool an AI model can call."
 tags:
   - "mcp"
   - "ai"
@@ -17,24 +17,24 @@ In this post I'll walk through building a simple MCP server in Python using [`fa
 
 * * *
 
-### What is MCP?
+## What Is MCP (Model Context Protocol)?
 
-At a high level, MCP (Model Communication Protocol) is a way to extend applications with programmable tools. Think of it like a command palette that speaks structured JSON instead of raw text. Your tools receive typed inputs with metadata and context, and return structured results that the model can reason about.
+At a high level, MCP (Model Context Protocol) is a way to extend applications with programmable tools. Think of it like a command palette that speaks structured JSON instead of raw text. Your tools receive typed inputs with metadata and context, and return structured results that the model can reason about.
 
 This makes it particularly useful for AI integrations, developer tooling, and anywhere you want an AI to be able to take actions rather than just produce text.
 
 * * *
 
-### Tools We'll Use
+## Tools We'll Use
 
 - **[`uv`](https://github.com/astral-sh/uv)** — a fast Python package manager written in Rust. Drop-in replacement for pip, but much faster.
 - **[`fastmcp`](https://pypi.org/project/fastmcp/)** — a Python library that lets you define MCP tools using simple decorators.
 
 * * *
 
-### Getting Started
+## Getting Started: Build a Python MCP Server
 
-#### 1. Initialize Your Project
+### 1. Initialize Your Project and Install FastMCP
 
 ```
 mkdir mcp-server-example

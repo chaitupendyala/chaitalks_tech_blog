@@ -1,9 +1,9 @@
 ---
-title: "I Built a Heads-Up Display for My Car Using Android"
+title: "I Built a Tesla-Style Car HUD with an Old Android Phone"
 date: 2026-03-06
 draft: false
 tags: ["android", "kotlin", "jetpack-compose", "side-project"]
-description: "How I turned an old phone into a Tesla-style heads-up display that shows speed, speed limits, and battery info while I drive."
+description: "How I turned an old Android phone into a Tesla-style heads-up display (HUD) for my car, showing speed, speed limits and battery info, built with Kotlin."
 ---
  
 Here's something that used to bother me every time I drove. Whenever I wanted to check my speed, see what road I was on, or find out the speed limit, I had to take my eyes off the road and look down at my phone screen. It sounds small, but it happens constantly, and every time you look away, even for a second, it's a risk. That frustration is what pushed me to build this.
