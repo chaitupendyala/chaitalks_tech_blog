@@ -20,7 +20,7 @@
 
 {{- /* Explicit Open Graph fallbacks for pages missing cover images */}}
 {{- $ogImage := "https://chaitalks.tech/logo.png" }}
-{{- with .Params.cover.image }}{{ $ogImage = . | absURL }}{{ end }}
+{{- with .Params.cover.image }}{{ if $.Params.cover.relative }}{{ $ogImage = path.Join $.RelPermalink . | absURL }}{{ else }}{{ $ogImage = . | absURL }}{{ end }}{{ end }}
 <meta property="og:site_name" content="{{ site.Title }}">
 <meta property="og:image" content="{{ $ogImage }}">
 <meta property="og:locale" content="en_US">
