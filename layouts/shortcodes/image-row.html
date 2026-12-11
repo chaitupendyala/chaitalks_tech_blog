@@ -1,0 +1,11 @@
+{{- /* Images side by side, e.g. phone screenshots. One "file | alt text" per line. */ -}}
+<div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin:1.5rem 0;">
+{{- range split (trim .Inner "\n ") "\n" }}
+  {{- $parts := split . "|" }}
+  {{- $file := trim (index $parts 0) " " }}
+  {{- $alt := trim (index $parts 1) " " }}
+  {{- $src := $file }}
+  {{- with $.Page.Resources.GetMatch $file }}{{ $src = .RelPermalink }}{{ end }}
+  <img src="{{ $src }}" alt="{{ $alt }}" loading="lazy" style="width:30%;min-width:160px;margin:0;border-radius:8px;">
+{{- end }}
+</div>
